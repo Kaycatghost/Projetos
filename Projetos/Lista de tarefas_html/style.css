@@ -1,0 +1,140 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+}
+
+#task-list {
+  width: 80%;
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+#task-list form {
+  width: 50%;
+  margin: 0 auto;
+  max-width: 400px;
+}
+
+#task-list input[type="text"] {
+  width: 80%;
+  max-width: 400px;
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  margin-right: 10px;
+}
+
+#task-list button[type="submit"] {
+  padding: 5px 10px;
+  background-color: #6c06d2;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+#task-list button[type="submit"]:hover {
+  background-color: #280470;
+}
+
+#task-list-items {
+  list-style-type: none;
+  padding: 0;
+}
+
+#task-list-items li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  padding: 10px;
+  background-color: #f9f9f9;
+  border-radius: 3px;
+  flex-wrap: wrap;
+}
+
+#task-list-items li span {
+  flex: 1;
+  margin-right: 10px;
+}
+
+#task-list-items li .task-actions {
+  display: flex;
+  gap: 10px;
+}
+
+#task-list-items li .task-actions button {
+  padding: 5px 10px;
+  background-color: #6c06d2;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+#task-list-items li .task-actions button:hover {
+  background-color: #280470;
+
+}
+
+#task-list-items li.done {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+#task-list-items li .due-date,
+#task-list-items li .due-time {
+  margin-left: 10px;
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+#task-list-items li .due-date:focus,
+#task-list-items li .due-time:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+#task-list-items li .due-date::placeholder,
+#task-list-items li .due-time::placeholder {
+  color: #888;
+}
+
+@media (max-width: 768px) {
+  #task-list {
+    padding: 10px;
+  }
+
+  #task-list input[type="text"] {
+    margin-right: 5px;
+  }
+
+  #task-list-items li {
+    flex-direction: column;
+  }
+
+  #task-list-items li span {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+
+  #task-list-items li .task-actions {
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  #task-list-items li .task-actions button {
+    width: 45%;
+  }
+}
